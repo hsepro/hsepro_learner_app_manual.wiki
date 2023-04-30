@@ -1,4 +1,3 @@
-## Request Training
 Learn how to request training using the learner app.
 - Watch the [video](https://www.youtube.com/watch?v=4nv99E8Zn5k) here.
 
