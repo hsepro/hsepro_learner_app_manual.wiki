@@ -1,7 +1,5 @@
-Learn how to request training using the learner app.
-- Watch the [video](https://www.youtube.com/watch?v=4nv99E8Zn5k) here.
+Learn how to request training using the learner app by watching this [video](https://www.youtube.com/watch?v=4nv99E8Zn5k) or by following the steps below:
 
-### Steps outlined
  1. Log in to your HSEPro account.
  2. On the training page, select Request Training to view available options.
  3. Browse the available trainings and select the one that you're interested in.
